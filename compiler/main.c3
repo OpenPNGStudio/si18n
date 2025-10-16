@@ -15,13 +15,13 @@ fn void main(String[] args)
         in = args[1];
         out = args[2];
     } else {
-        in = args[1];
-        lang = args[2];
+        in = args[2];
+        lang = args[1];
         out = args[3];
     }
 
     if (lang) {
-        abort("compiling against template not yet implemented");
+        compile::with_template(in, lang, out)!!;
     } else {
         compile::template(in, out)!!;
     }

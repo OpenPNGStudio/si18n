@@ -1,4 +1,4 @@
-/* spdx-license-identifier: bsd-2-clause */
+/* SPDX-License-Identifier: BSD-2-Clause */
 module compiler::strcmp;
 
 import std::math;

@@ -10,6 +10,10 @@
         "compiler": {
             "type": "executable",
             "sources": ["compiler/**"]
+        },
+        "sample": {
+            "type": "executable",
+            "sources": ["sample/sample.c3", "src/**"]
         }
     },
     "cpu": "generic",

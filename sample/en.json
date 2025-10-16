@@ -5,9 +5,13 @@
         "gray": ""
     },
     "variants": {
+        "UV": {
+            "color": "roloc"
+        },
         "GB": {
             "gray": "grey",
-            "color": "colour"
+            "color": "colour",
+            "forest": "woods"
         }
     }
 }

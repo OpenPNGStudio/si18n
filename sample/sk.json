@@ -1,6 +1,12 @@
 {
     "base": {
         "color": "farba",
-        "forest": "les"
+        "forest": "les",
+        "gray": "sivá"
+    },
+    "variants": {
+        "CZ": {
+            "gray": "šedá"
+        }
     }
 }
