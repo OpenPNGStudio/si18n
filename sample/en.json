@@ -1,0 +1,13 @@
+{
+    "base": {
+        "forest": "",
+        "color": "",
+        "gray": ""
+    },
+    "variants": {
+        "GB": {
+            "gray": "grey",
+            "color": "colour"
+        }
+    }
+}
